@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Microsoft cloud sandbox",
+      "request": "launch",
+      "type": "al",
+      "tenant": "be8e1ebd-14f4-4d64-984b-a0c616ddcea4",
+      "environmentType": "Sandbox",
+      "environmentName": "NOVA_Trading",
+      "startupObjectId": 50101,
+      "startupObjectType": "Page",
+      "breakOnError": "All",
+      "launchBrowser": true,
+      "enableLongRunningSqlStatements": true,
+      "enableSqlInformationDebugger": true,
+      "schemaUpdateMode": "Synchronize"
+    }
+  ]
+}
